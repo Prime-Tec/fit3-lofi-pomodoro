@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.f3x
+screens/
+local/
