@@ -28,6 +28,7 @@ A cozy native `.f3x` Pomodoro timer for the **Samsung Galaxy Fit3 (SM-R390, `R39
 
 If you already have the [yksen/fit3-toolkit](https://github.com/yksen/fit3-toolkit) Application Hub installed on your Galaxy Fit3:
 
+- **From the store:** [Lofi Pomodoro on Bandstand](https://prime-tec.github.io/bandstand/app/lofi-pomodoro/), next to the other apps for the Fit3. New to this? [Set up your band](https://prime-tec.github.io/bandstand/setup/) first.
 - **Android app:** download `lofi-pomodoro.f3x` from [Releases](../../releases) and install it from the **Apps** tab.
 - **PC CLI:**
   ```sh
